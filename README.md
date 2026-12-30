@@ -1,0 +1,1 @@
+This is one of my first projects, it's a simple autoclicker script. You can edit the rest time and which mouse button it clicks with.
